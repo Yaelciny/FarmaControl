@@ -1,10 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react"
 import { PackageMinus, Plus, Search, X } from "lucide-react"
-import type {
-  CrearSalida,
-  LoteDisponible,
-  Salida
-} from "../../../preload/global"
+import type { CrearSalida, LoteDisponible, Salida } from "../api"
 
 const formularioInicial = {
   lote_id: "",

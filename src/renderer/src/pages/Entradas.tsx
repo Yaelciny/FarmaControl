@@ -9,12 +9,7 @@ import {
   Search,
   X
 } from "lucide-react"
-import type {
-  CrearEntrada,
-  Entrada,
-  Producto,
-  Proveedor
-} from "../../../preload/global"
+import type { CrearEntrada, Entrada, Producto, Proveedor } from "../api"
 import {
   fechaActualMexicoISO,
   formatearFechaHoraMexico

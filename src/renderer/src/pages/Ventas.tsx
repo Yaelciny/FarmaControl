@@ -6,7 +6,7 @@ import {
   ShoppingCart,
   Trash2
 } from "lucide-react"
-import type { ProductoVenta } from "../../../preload/global"
+import type { ProductoVenta } from "../api"
 
 interface ArticuloCarrito {
   producto: ProductoVenta

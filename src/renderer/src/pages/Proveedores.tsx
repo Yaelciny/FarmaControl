@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react"
 import { Pencil, Plus, Power, Search, Trash2, X } from "lucide-react"
-import type { DatosProveedor, Proveedor } from "../../../preload/global"
+import type { DatosProveedor, Proveedor } from "../api"
 
 const formularioInicial: DatosProveedor = {
   nombre: "",

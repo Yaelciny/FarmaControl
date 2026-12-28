@@ -39,7 +39,7 @@ import type {
   DashboardAlerta,
   DashboardResumen,
   ResultadoBusqueda
-} from "../../preload/global"
+} from "./api"
 import logo from "../../assets/logo-sinfondo.png"
 
 type Pagina =

@@ -9,7 +9,7 @@ import {
   RefreshCw,
   TrendingUp
 } from "lucide-react"
-import type { ReporteResumen } from "../../../preload/global"
+import type { ReporteResumen } from "../api"
 import type { LucideIcon } from "lucide-react"
 import { fechaActualMexicoISO } from "../../../shared/fecha"
 

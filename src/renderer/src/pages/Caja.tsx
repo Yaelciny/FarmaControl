@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react"
 import { Calculator, History, WalletCards } from "lucide-react"
-import type { CajaCorte, CajaResumen } from "../../../preload/global"
+import type { CajaCorte, CajaResumen } from "../api"
 import { formatearFechaHoraMexico } from "../../../shared/fecha"
 
 const estadoInicial: CajaResumen = {

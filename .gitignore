@@ -5,6 +5,8 @@ node_modules/
 out/
 dist/
 release/
+src-tauri/target/
+src-tauri/gen/schemas/
 *.exe
 
 # Variables de entorno
@@ -22,6 +24,7 @@ release/
 backups/
 
 # Archivos temporales
+.eslintcache
 *.log
 .DS_Store
 Thumbs.db

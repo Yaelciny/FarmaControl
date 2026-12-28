@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { Eye, RotateCcw, Search, X } from "lucide-react"
-import type { VentaDetalle, VentaResumen } from "../../../preload/global"
+import type { VentaDetalle, VentaResumen } from "../api"
 import { formatearFechaHoraMexico } from "../../../shared/fecha"
 
 function Historial(): React.JSX.Element {

@@ -1,34 +1,20 @@
-# farmacontrol
+# Farmacia Medina
 
-An Electron application with React and TypeScript
+Aplicación de escritorio con Tauri, Rust, SQLite y React.
 
-## Recommended IDE Setup
+## Desarrollo en Windows
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-
-## Project Setup
-
-### Install
+Requiere Node.js, Rust con la cadena MSVC, Visual Studio Build Tools con C++ y el runtime WebView2.
 
 ```bash
-$ npm install
+npm ci
+npm run dev
 ```
 
-### Development
+## Instalador
 
 ```bash
-$ npm run dev
+npm run build:win
 ```
 
-### Build
-
-```bash
-# For windows
-$ npm run build:win
-
-# For macOS
-$ npm run build:mac
-
-# For Linux
-$ npm run build:linux
-```
+El instalador se guarda en `src-tauri/target/release/bundle/nsis/`.

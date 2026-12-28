@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { CalendarDays, PackagePlus, Plus, Trash2, X } from "lucide-react"
-import type { Producto, Proveedor } from "../../../preload/global"
+import type { Producto, Proveedor } from "../api"
 import { fechaActualMexicoISO } from "../../../shared/fecha"
 
 interface LineaRecepcion {

@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react"
 import { Pencil, Plus, Power, Trash2, X } from "lucide-react"
-import type { Producto } from "../../../preload/global"
+import type { Producto } from "../api"
 
 const formularioInicial = {
   codigo_barras: "",
